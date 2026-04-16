@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Latihan Markup</title>
+
+   
+    <link rel="stylesheet" href="style.css"/>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+
+</head>
+<body>
+
+<div id="wrapper">
+
+    <div id="header">
+      
+
+        <ul id="menu-utama">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Tutorial</a></li>
+            <li><a href="#">Video</a></li>
+        </ul>
+
+        <form>
+            <input type="text" placeholder="Search..." />
+        </form>
+    </div>
+
+ 
+    <div class="slider">
+        <div><img src="dongker.jpeg"></div>
+        <div><img src="the.jpeg"></div>
+        <div><img src="oasis.jpeg"></div>
+    </div>
+
+    <div id="content">
+
+        <div id="daftar-artikel">
+
+            <div class="artikel">
+                <img src="the.jpeg" />
+                <div>
+                    <h1>The Panturas</h1>
+                    <b>2015</b>
+                    <b>Followers : 350,000</b>
+                    <p>The Panturas adalah band surf rock asal Jatinangor yang terbentuk pada akhir 2015. Band ini beranggotakan empat orang: Abyan Nabilio (vokal, gitar), Rizal Taufik (gitar), Bagus Patria (bass), dan Surya Fikri (drum). Mereka dikenal dengan gaya musik unik yang terinspirasi dari pantai dan jalur Pantura</p>
+                    <a href="#">Watch This</a>
+                </div>
+            </div>
+
+            <div class="artikel">
+                <img src="oasis.jpeg" />
+                <div>
+                    <h1>Oasis</h1>
+                    <b>1991</b>
+                    <b>Followers : 8,700,000</b>
+                    <p>Oasis adalah band rock legendaris asal Manchester yang sangat terkenal di era 1990-an, terutama dalam genre Britpop.                
+                    <a href="#">Watch This</a>
+                </div>
+            </div>
+
+             <div class="artikel">
+                <img src="dongker.jpeg" alt="Gambar Artikel" />
+                <div>
+                    <h1>Dongker</h1>
+                    <b>2019</b>
+                    <b>Views : 159,000</b>
+                    <p>Dongker adalah band indie/alternative asal Bandung yang dikenal dengan musik post-punk / alternative rock dengan nuansa gelap (sesuai namanya “dongker” = biru tua).</p>
+                    <a href="#">Watch This</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- SIDEBAR -->
+        <div id="sidebar">
+            <h2>Who we are?</h2>
+            <p>🎸Band surf rock Indonesia asal Jatinangor (2015)
+👉 Ciri: nuansa pantai, retro, gitar surf, tema laut
+👉 Vibe: santai, petualangan, catchy, summer vibes 🌊</p>
+
+<p>🎸 Oasis
+
+Band rock legendaris dari Manchester (1991)
+👉 Ciri: Britpop, anthem besar, emosional
+👉 Vibe: nostalgia, powerful, ikonik</p>
+
+<p>🎸 Dongker
+
+Band indie/alternative dari Bandung (±2019)
+👉 Ciri: post-punk, gelap, atmosferik
+👉 Vibe: sendu, dingin, reflektif</p>
+        
+        <h2>Artikel berdasarkan kategori</h2> 
+             <ul> 
+                <li><a href= >Band</a></li> 
+                <li><a href= >Lagu</a></li> 
+                <li><a href= >Musik</a></li> 
+        </div>
+    </div>
+
+    <div id="footer">
+        <p>Copyright 2026 by Fawaz X PPLG 1</p>
+    </div>
+
+</div>
+
+<!--  jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!--  SLICK JS -->
+<script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+<!--  AKTIFKAN SLIDER -->
+<script>
+$(document).ready(function(){
+  $('.slider').slick({
+    autoplay: true,
+    autoplaySpeed: 2000,
+    dots: true,
+    arrows: true
+  });
+});
+</script>
+
+</body>
+</html>
